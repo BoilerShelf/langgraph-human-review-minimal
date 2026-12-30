@@ -6,6 +6,8 @@ Human-in-the-loop in LangGraph: a small graph that stops and waits for a person.
 
 You bring the model: add your own API key, or plug in your own LangChain or LlamaIndex model. Without a key the app still starts, and starting a run returns a clear error that names the variable to set.
 
+Need the full application? See [Document Workflow Delivery Kit](https://www.boilershelf.com/store/ai-agent-boilerplates/document-workflow-delivery-kit?utm_source=github&utm_medium=readme&utm_campaign=langgraph-human-review-minimal).
+
 ## Example: a draft waiting for human review
 
 A real run with `gemini-3.5-flash-lite` on a made-up message. The model had no refund policy, so it left a gap:
@@ -259,6 +261,18 @@ This is a starter that shows one pattern. It does not save runs across a restart
 ## Taking it further
 
 To use this for real you would add: a checkpointer that saves to a database, a list of what is waiting and a screen to work through it, accounts so you know who approved what, and a real way to send the reply.
+
+## Free kit or full kit
+
+| | This free kit | [Document Workflow Delivery Kit](https://www.boilershelf.com/store/ai-agent-boilerplates/document-workflow-delivery-kit?utm_source=github&utm_medium=readme&utm_campaign=langgraph-human-review-minimal) |
+|---|---|---|
+| Interface | API only | Next.js web app |
+| What gets reviewed | A drafted reply to a message | Data extracted from documents |
+| Waiting items | One run at a time by id, kept in memory | Review queue |
+| History | None | Document history with old and new values |
+| Accounts | None | Sign-up, admin and user roles |
+
+The full kit column comes from its product page. Editions differ.
 
 ## FAQ
 
