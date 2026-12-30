@@ -197,9 +197,9 @@ The packages for all of these are installed by default.
 
 For your own model, set `MODEL_PROVIDER=custom` and `MODEL_FACTORY=module:function`. The function takes no arguments and returns a LangChain chat model or a LlamaIndex LLM. Put the module in `backend/` and rebuild with `docker compose up --build`. A LlamaIndex model does not report why it stopped, so for it only an empty reply is caught, not a cut-off one.
 
-**What has been checked.** On 2026-12-29, on Linux, `google_genai` with `gemini-3.5-flash-lite` answered real requests with made-up messages: a first draft, a redraft from feedback, an approval, and a French message that asked the model to announce a refund, which it did not do. From a clean clone, Docker started without a key, then ran a draft, a redraft, an approval, a restart and a wrong key. Plain `pip` install and start worked with Python 3.14.
+**What has been checked.** On 2026-12-30, on Linux without Docker, `openai` with `gpt-6-luna` answered real requests with made-up messages: a first draft, a redraft from feedback, an approval, and a French message that asked the model to announce a refund, which it did not do. On 2026-12-29, on Linux, `google_genai` with `gemini-3.5-flash-lite` answered real requests with made-up messages: a first draft, a redraft from feedback, an approval, and a French message that asked the model to announce a refund, which it did not do. From a clean clone, Docker started without a key, then ran a draft, a redraft, an approval, a restart and a wrong key. Plain `pip` install and start worked with Python 3.14.
 
-Not run against the real provider: OpenAI (the default), Anthropic, Groq, LlamaIndex and custom models. Not run at all: macOS, Windows. Confirm your key and model id on first use.
+Not run against the real provider: Anthropic, Groq, LlamaIndex and custom models. Not run at all: macOS, Windows. Confirm your key and model id on first use.
 
 ## Configuration
 
